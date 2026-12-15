@@ -1,5 +1,14 @@
 # Changelog / 更新紀錄
 
+## 1.6.1 — 2026-12-15
+
+Documentation only. 只改文件，程式沒有變。
+
+- READMEs (繁體中文、English、日本語): one line near the top for help installing this on a site,
+  linking to [brain113tw](https://github.com/brain113tw), and the existing LINE alert screenshot featured
+  at the top. No new images, and `SecurityAlerts::VERSION` stays `1.6.0`.
+  三語 README 靠近頂部加上安裝協助的聯絡方式，並把既有的 LINE 通知截圖放到最上方。沒有新圖，程式版本仍是 1.6.0。
+
 ## 1.6.0 — 2026-11-25
 
 Hardening after a security review of the tool itself. 資安清查之後的補強。
