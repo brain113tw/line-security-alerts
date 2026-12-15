@@ -2,6 +2,10 @@
 
 [English](README.en.md) | [日本語](README.ja.md)
 
+![手機上收到的 LINE 通知：左邊是自己上傳更新後的兩則，右邊是模擬有人放了後門](docs/example-zh-TW.png)
+
+需要幫忙裝在你的網站？[歡迎聯絡](https://github.com/brain113tw)。
+
 給小型 PHP 網站（網路商店、預約網站、自架 CMS）的**入侵警報**：平常完全安靜，
 看起來不對勁時，在你每天都在看的 LINE 上收到一則訊息，告訴你發生什麼事、下一步該做什麼。
 

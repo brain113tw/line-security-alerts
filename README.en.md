@@ -2,6 +2,10 @@
 
 [中文](README.md) | [日本語](README.ja.md)
 
+![What the alerts look like on a phone: two notices after the owner's own deployments on the left, a simulated backdoor on the right](docs/example-en.png)
+
+Need help installing this on your site? [Get in touch](https://github.com/brain113tw).
+
 Intrusion alerts for small PHP websites (online shops, booking sites, self-hosted CMSs). Silent
 while everything is normal; when something looks wrong you get one LINE message saying what
 happened and what to do first.
